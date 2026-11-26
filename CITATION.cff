@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Cite this supporting analysis together with the original Hypercar Finance Market Data release."
+title: "How thin stock changes a supercar asking-price comparison"
+type: software
+authors:
+  - family-names: Lenzie
+    given-names: Matt
+    affiliation: Hypercar Finance / Lenzie Consulting Ltd
+version: 1.0.0
+date-released: 2026-11-26
+abstract: "Reproducible model-level selection-sensitivity analysis of the public 26 November 2026 Worth more than new aggregate. Asking prices are not achieved prices or investment returns."

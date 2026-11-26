@@ -1,0 +1,284 @@
+{
+  "analysis_id": "HCF-WMN-20261126-A01",
+  "source_url": "https://hypercarfinance.co.uk/market-data/worth-more-than-new/2026-11-26",
+  "source_sha256": "d4e9c1d7e06fe32e190887a0469965653141ea5aa1d7ff4993f008764a6ed807",
+  "unit": "Equally weighted model-level published premiums, rounded to 0.1 percentage point",
+  "controls": {
+    "source_row_count": true,
+    "source_listing_count": true,
+    "headline_model_count": true,
+    "headline_listing_count": true,
+    "headline_above_list_count": true,
+    "headline_median": true,
+    "headline_display_value": true
+  },
+  "scenarios": [
+    {
+      "scenario": "Published headline selection",
+      "models": 9,
+      "listings": 21,
+      "models_above_list": 8,
+      "median_premium_pct": 32.1,
+      "included_models": [
+        "Lamborghini Aventador LP 780-4 Ultimae",
+        "Porsche 911 S/T",
+        "Lamborghini Huracán STO",
+        "Porsche 911 Dakar",
+        "Porsche 911 GT3 Touring (992.2)",
+        "Porsche 911 GT3 (992.2)",
+        "Lamborghini Urus SE",
+        "Ferrari Purosangue",
+        "Rolls-Royce Spectre"
+      ]
+    },
+    {
+      "scenario": "Headline models with at least 2 listings",
+      "models": 5,
+      "listings": 17,
+      "models_above_list": 5,
+      "median_premium_pct": 20.8,
+      "included_models": [
+        "Lamborghini Huracán STO",
+        "Porsche 911 GT3 Touring (992.2)",
+        "Porsche 911 GT3 (992.2)",
+        "Lamborghini Urus SE",
+        "Ferrari Purosangue"
+      ]
+    },
+    {
+      "scenario": "Headline models with at least 3 listings",
+      "models": 4,
+      "listings": 15,
+      "models_above_list": 4,
+      "median_premium_pct": 18.1,
+      "included_models": [
+        "Porsche 911 GT3 Touring (992.2)",
+        "Porsche 911 GT3 (992.2)",
+        "Lamborghini Urus SE",
+        "Ferrari Purosangue"
+      ]
+    },
+    {
+      "scenario": "Headline models excluding approximate list prices",
+      "models": 8,
+      "listings": 20,
+      "models_above_list": 7,
+      "median_premium_pct": 26.5,
+      "included_models": [
+        "Porsche 911 S/T",
+        "Lamborghini Huracán STO",
+        "Porsche 911 Dakar",
+        "Porsche 911 GT3 Touring (992.2)",
+        "Porsche 911 GT3 (992.2)",
+        "Lamborghini Urus SE",
+        "Ferrari Purosangue",
+        "Rolls-Royce Spectre"
+      ]
+    }
+  ],
+  "leave_one_model_out": [
+    {
+      "scenario": "Remove Lamborghini Aventador LP 780-4 Ultimae",
+      "models": 8,
+      "listings": 20,
+      "models_above_list": 7,
+      "median_premium_pct": 26.5,
+      "included_models": [
+        "Porsche 911 S/T",
+        "Lamborghini Huracán STO",
+        "Porsche 911 Dakar",
+        "Porsche 911 GT3 Touring (992.2)",
+        "Porsche 911 GT3 (992.2)",
+        "Lamborghini Urus SE",
+        "Ferrari Purosangue",
+        "Rolls-Royce Spectre"
+      ]
+    },
+    {
+      "scenario": "Remove Porsche 911 S/T",
+      "models": 8,
+      "listings": 20,
+      "models_above_list": 7,
+      "median_premium_pct": 26.5,
+      "included_models": [
+        "Lamborghini Aventador LP 780-4 Ultimae",
+        "Lamborghini Huracán STO",
+        "Porsche 911 Dakar",
+        "Porsche 911 GT3 Touring (992.2)",
+        "Porsche 911 GT3 (992.2)",
+        "Lamborghini Urus SE",
+        "Ferrari Purosangue",
+        "Rolls-Royce Spectre"
+      ]
+    },
+    {
+      "scenario": "Remove Lamborghini Huracán STO",
+      "models": 8,
+      "listings": 19,
+      "models_above_list": 7,
+      "median_premium_pct": 26.5,
+      "included_models": [
+        "Lamborghini Aventador LP 780-4 Ultimae",
+        "Porsche 911 S/T",
+        "Porsche 911 Dakar",
+        "Porsche 911 GT3 Touring (992.2)",
+        "Porsche 911 GT3 (992.2)",
+        "Lamborghini Urus SE",
+        "Ferrari Purosangue",
+        "Rolls-Royce Spectre"
+      ]
+    },
+    {
+      "scenario": "Remove Porsche 911 Dakar",
+      "models": 8,
+      "listings": 20,
+      "models_above_list": 7,
+      "median_premium_pct": 26.5,
+      "included_models": [
+        "Lamborghini Aventador LP 780-4 Ultimae",
+        "Porsche 911 S/T",
+        "Lamborghini Huracán STO",
+        "Porsche 911 GT3 Touring (992.2)",
+        "Porsche 911 GT3 (992.2)",
+        "Lamborghini Urus SE",
+        "Ferrari Purosangue",
+        "Rolls-Royce Spectre"
+      ]
+    },
+    {
+      "scenario": "Remove Porsche 911 GT3 Touring (992.2)",
+      "models": 8,
+      "listings": 18,
+      "models_above_list": 7,
+      "median_premium_pct": 37.0,
+      "included_models": [
+        "Lamborghini Aventador LP 780-4 Ultimae",
+        "Porsche 911 S/T",
+        "Lamborghini Huracán STO",
+        "Porsche 911 Dakar",
+        "Porsche 911 GT3 (992.2)",
+        "Lamborghini Urus SE",
+        "Ferrari Purosangue",
+        "Rolls-Royce Spectre"
+      ]
+    },
+    {
+      "scenario": "Remove Porsche 911 GT3 (992.2)",
+      "models": 8,
+      "listings": 18,
+      "models_above_list": 7,
+      "median_premium_pct": 42.7,
+      "included_models": [
+        "Lamborghini Aventador LP 780-4 Ultimae",
+        "Porsche 911 S/T",
+        "Lamborghini Huracán STO",
+        "Porsche 911 Dakar",
+        "Porsche 911 GT3 Touring (992.2)",
+        "Lamborghini Urus SE",
+        "Ferrari Purosangue",
+        "Rolls-Royce Spectre"
+      ]
+    },
+    {
+      "scenario": "Remove Lamborghini Urus SE",
+      "models": 8,
+      "listings": 16,
+      "models_above_list": 7,
+      "median_premium_pct": 42.7,
+      "included_models": [
+        "Lamborghini Aventador LP 780-4 Ultimae",
+        "Porsche 911 S/T",
+        "Lamborghini Huracán STO",
+        "Porsche 911 Dakar",
+        "Porsche 911 GT3 Touring (992.2)",
+        "Porsche 911 GT3 (992.2)",
+        "Ferrari Purosangue",
+        "Rolls-Royce Spectre"
+      ]
+    },
+    {
+      "scenario": "Remove Ferrari Purosangue",
+      "models": 8,
+      "listings": 17,
+      "models_above_list": 7,
+      "median_premium_pct": 42.7,
+      "included_models": [
+        "Lamborghini Aventador LP 780-4 Ultimae",
+        "Porsche 911 S/T",
+        "Lamborghini Huracán STO",
+        "Porsche 911 Dakar",
+        "Porsche 911 GT3 Touring (992.2)",
+        "Porsche 911 GT3 (992.2)",
+        "Lamborghini Urus SE",
+        "Rolls-Royce Spectre"
+      ]
+    },
+    {
+      "scenario": "Remove Rolls-Royce Spectre",
+      "models": 8,
+      "listings": 20,
+      "models_above_list": 8,
+      "median_premium_pct": 42.7,
+      "included_models": [
+        "Lamborghini Aventador LP 780-4 Ultimae",
+        "Porsche 911 S/T",
+        "Lamborghini Huracán STO",
+        "Porsche 911 Dakar",
+        "Porsche 911 GT3 Touring (992.2)",
+        "Porsche 911 GT3 (992.2)",
+        "Lamborghini Urus SE",
+        "Ferrari Purosangue"
+      ]
+    }
+  ],
+  "leave_one_model_out_range_pct": [
+    26.5,
+    42.7
+  ],
+  "segments_recomputed": [
+    {
+      "scenario": "limited",
+      "models": 4,
+      "listings": 5,
+      "models_above_list": 4,
+      "median_premium_pct": 67.6,
+      "included_models": [
+        "Lamborghini Aventador LP 780-4 Ultimae",
+        "Porsche 911 S/T",
+        "Lamborghini Huracán STO",
+        "Porsche 911 Dakar"
+      ]
+    },
+    {
+      "scenario": "gt",
+      "models": 2,
+      "listings": 6,
+      "models_above_list": 2,
+      "median_premium_pct": 26.5,
+      "included_models": [
+        "Porsche 911 GT3 Touring (992.2)",
+        "Porsche 911 GT3 (992.2)"
+      ]
+    },
+    {
+      "scenario": "series",
+      "models": 3,
+      "listings": 10,
+      "models_above_list": 2,
+      "median_premium_pct": 5.3,
+      "included_models": [
+        "Lamborghini Urus SE",
+        "Ferrari Purosangue",
+        "Rolls-Royce Spectre"
+      ]
+    }
+  ],
+  "source_metadata_note": "summary.series_median_premium_pct is 15.4; the three rows explicitly labelled series have median 5.3, agreeing with summary.segments. The legacy scalar is not used. The source file is preserved unchanged.",
+  "limitations": [
+    "A selected cross-section, not a market census or time series.",
+    "Asking prices are not achieved prices, valuations or investment returns.",
+    "Changing minimum listing count also changes model and segment composition.",
+    "Listing counts do not establish independence or distinct vehicles.",
+    "No inference about lending, approval, residual guarantees or future resale values."
+  ]
+}
